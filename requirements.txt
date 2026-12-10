@@ -1,0 +1,1 @@
+# No external libraries are needed. The project uses only the Python standard library (Python 3.8+).
