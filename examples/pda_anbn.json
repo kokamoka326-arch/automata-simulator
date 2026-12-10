@@ -1,0 +1,18 @@
+{
+  "comment": "Deterministic PDA for a^n b^n (n >= 0). Push A for every a, pop A for every b.",
+  "type": "pushdown",
+  "states": ["q0", "q1", "q2"],
+  "alphabet": ["a", "b"],
+  "stack_alphabet": ["Z", "A"],
+  "start": "q0",
+  "start_stack": "Z",
+  "finals": ["q2"],
+  "accept_by": "final_state",
+  "transitions": [
+    ["q0", "a", "ε", "q0", "A"],
+    ["q0", "b", "A", "q1", "ε"],
+    ["q0", "ε", "Z", "q2", "Z"],
+    ["q1", "b", "A", "q1", "ε"],
+    ["q1", "ε", "Z", "q2", "Z"]
+  ]
+}

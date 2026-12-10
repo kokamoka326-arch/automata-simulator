@@ -1,0 +1,14 @@
+{
+  "comment": "Mealy machine: outputs 1 exactly when the last two symbols read are 'ab', otherwise 0.",
+  "type": "mealy",
+  "states": ["s0", "sa"],
+  "alphabet": ["a", "b"],
+  "output_alphabet": ["0", "1"],
+  "start": "s0",
+  "transitions": [
+    ["s0", "a", "sa", "0"],
+    ["s0", "b", "s0", "0"],
+    ["sa", "a", "sa", "0"],
+    ["sa", "b", "s0", "1"]
+  ]
+}

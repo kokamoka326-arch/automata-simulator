@@ -1,0 +1,15 @@
+{
+  "comment": "Moore machine: after each symbol, outputs 1 if the number of 1s read so far is odd, else 0.",
+  "type": "moore",
+  "states": ["even", "odd"],
+  "alphabet": ["0", "1"],
+  "output_alphabet": ["0", "1"],
+  "start": "even",
+  "outputs": {"even": "0", "odd": "1"},
+  "transitions": [
+    ["even", "0", "even"],
+    ["even", "1", "odd"],
+    ["odd", "0", "odd"],
+    ["odd", "1", "even"]
+  ]
+}

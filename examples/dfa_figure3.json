@@ -1,0 +1,15 @@
+{
+  "comment": "The DFA from Figures 3-6 of the paper: strings of a's, then b's, then c's (e.g. aabbcc).",
+  "type": "finite",
+  "states": ["q0", "q1", "q2"],
+  "alphabet": ["a", "b", "c"],
+  "start": "q0",
+  "finals": ["q2"],
+  "transitions": [
+    ["q0", "a", "q0"],
+    ["q0", "b", "q1"],
+    ["q1", "b", "q1"],
+    ["q1", "c", "q2"],
+    ["q2", "c", "q2"]
+  ]
+}

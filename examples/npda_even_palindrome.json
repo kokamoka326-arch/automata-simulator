@@ -1,0 +1,19 @@
+{
+  "comment": "Nondeterministic PDA for even-length palindromes w w^R over {a,b}. It must GUESS the middle.",
+  "type": "pushdown",
+  "states": ["push", "pop", "accept"],
+  "alphabet": ["a", "b"],
+  "stack_alphabet": ["Z", "a", "b"],
+  "start": "push",
+  "start_stack": "Z",
+  "finals": ["accept"],
+  "accept_by": "final_state",
+  "transitions": [
+    ["push", "a", "ε", "push", "a"],
+    ["push", "b", "ε", "push", "b"],
+    ["push", "ε", "ε", "pop", "ε"],
+    ["pop", "a", "a", "pop", "ε"],
+    ["pop", "b", "b", "pop", "ε"],
+    ["pop", "ε", "Z", "accept", "Z"]
+  ]
+}

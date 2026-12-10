@@ -1,0 +1,13 @@
+{
+  "comment": "NFA with an ε-move: a* followed by b*.",
+  "type": "finite",
+  "states": ["p0", "p1"],
+  "alphabet": ["a", "b"],
+  "start": "p0",
+  "finals": ["p1"],
+  "transitions": [
+    ["p0", "a", "p0"],
+    ["p0", "ε", "p1"],
+    ["p1", "b", "p1"]
+  ]
+}
