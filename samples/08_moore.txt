@@ -1,0 +1,18 @@
+Machine type: Moore machine
+Formal definition:
+({even, odd}, {0, 1}, {0, 1}, δ, λ, even)
+δ(even, 0) = even
+δ(even, 1) = odd
+δ(odd, 0) = odd
+δ(odd, 1) = even
+λ(even) = 0
+λ(odd) = 1
+
+Input string: 1101
+  Start in even, output 0
+  Step 1: read '1' -> odd, output 1    output so far: 01
+  Step 2: read '1' -> even, output 0    output so far: 010
+  Step 3: read '0' -> even, output 0    output so far: 0100
+  Step 4: read '1' -> odd, output 1    output so far: 01001
+  Final output: 01001
+

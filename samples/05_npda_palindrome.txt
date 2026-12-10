@@ -1,0 +1,19 @@
+Machine type: Pushdown accepter
+Formal definition:
+({push, pop, accept}, {a, b}, {Z, a, b}, δ, push, Z, {accept})
+δ(push, a, ε) ∋ (push, a)
+δ(push, b, ε) ∋ (push, b)
+δ(push, ε, ε) ∋ (pop, ε)
+δ(pop, a, a) ∋ (pop, ε)
+δ(pop, b, b) ∋ (pop, ε)
+δ(pop, ε, Z) ∋ (accept, Z)
+Accepts by: final state
+
+Input string: abba
+(push, abba, Z) ⊢ (push, bba, aZ) ⊢ (push, ba, baZ) ⊢ (pop, ba, baZ) ⊢ (pop, a, aZ) ⊢ (pop, ε, Z) ⊢ (accept, ε, Z)  (ACCEPT)
+Steps leading to acceptance: 6
+
+Input string: abab
+(push, abab, Z) ⊢ (pop, abab, Z) ⊢ (accept, abab, Z)  (REJECT)
+These are the steps of the last path tested before declaring rejection.
+

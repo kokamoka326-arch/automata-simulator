@@ -1,0 +1,20 @@
+Machine type: Finite accepter
+Nondeterministic
+Formal definition:
+({q0, q1, q2}, {a, b}, δ, q0, {q2})
+δ(q0, a) = {q0, q1}
+δ(q0, b) = {q0}
+δ(q1, b) = {q2}
+
+Input string: aab
+q0aab ⊢ q0ab ⊢ q1b ⊢ q2  (ACCEPT)
+Steps leading to acceptance: 3
+
+Input string: abba
+q0abba ⊢ q1bba ⊢ q2ba  (REJECT)
+These are the steps of the last path tested before declaring rejection.
+
+Input string: babab
+q0babab ⊢ q0abab ⊢ q0bab ⊢ q0ab ⊢ q1b ⊢ q2  (ACCEPT)
+Steps leading to acceptance: 5
+

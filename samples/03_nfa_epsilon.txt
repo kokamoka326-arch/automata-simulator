@@ -1,0 +1,20 @@
+Machine type: Finite accepter
+Nondeterministic
+Formal definition:
+({p0, p1}, {a, b}, δ, p0, {p1})
+δ(p0, a) = {p0}
+δ(p0, ε) = {p1}
+δ(p1, b) = {p1}
+
+Input string: aabb
+p0aabb ⊢ p0abb ⊢ p0bb ⊢ p1bb ⊢ p1b ⊢ p1  (ACCEPT)
+Steps leading to acceptance: 5
+
+Input string: ε (empty string)
+p0 ⊢ p1  (ACCEPT)
+Steps leading to acceptance: 1
+
+Input string: aba
+p0aba ⊢ p1aba  (REJECT)
+These are the steps of the last path tested before declaring rejection.
+

@@ -1,0 +1,34 @@
+Machine type: Turing machine
+Formal definition:
+({q0, q1, q2, q3, q4, q5, qa}, {a, b, c}, {a, b, c, X, Y, Z, _}, δ, q0, _, {qa})
+δ(q0, a) = (q1, X, R)
+δ(q0, Y) = (q4, Y, R)
+δ(q0, _) = (qa, _, S)
+δ(q1, a) = (q1, a, R)
+δ(q1, Y) = (q1, Y, R)
+δ(q1, b) = (q2, Y, R)
+δ(q2, b) = (q2, b, R)
+δ(q2, Z) = (q2, Z, R)
+δ(q2, c) = (q3, Z, L)
+δ(q3, a) = (q3, a, L)
+δ(q3, b) = (q3, b, L)
+δ(q3, Y) = (q3, Y, L)
+δ(q3, Z) = (q3, Z, L)
+δ(q3, X) = (q0, X, R)
+δ(q4, Y) = (q4, Y, R)
+δ(q4, Z) = (q5, Z, R)
+δ(q5, Z) = (q5, Z, R)
+δ(q5, _) = (qa, _, S)
+
+Input string: abc
+q0abc ⊢ Xq1bc ⊢ XYq2c ⊢ Xq3YZ ⊢ q3XYZ ⊢ Xq0YZ ⊢ XYq4Z ⊢ XYZq5_ ⊢ XYZqa_  (ACCEPT)
+Steps leading to acceptance: 8
+
+Input string: aabbcc
+q0aabbcc ⊢ Xq1abbcc ⊢ Xaq1bbcc ⊢ XaYq2bcc ⊢ XaYbq2cc ⊢ XaYq3bZc ⊢ Xaq3YbZc ⊢ Xq3aYbZc ⊢ q3XaYbZc ⊢ Xq0aYbZc ⊢ XXq1YbZc ⊢ XXYq1bZc ⊢ XXYYq2Zc ⊢ XXYYZq2c ⊢ XXYYq3ZZ ⊢ XXYq3YZZ ⊢ XXq3YYZZ ⊢ Xq3XYYZZ ⊢ XXq0YYZZ ⊢ XXYq4YZZ ⊢ XXYYq4ZZ ⊢ XXYYZq5Z ⊢ XXYYZZq5_ ⊢ XXYYZZqa_  (ACCEPT)
+Steps leading to acceptance: 23
+
+Input string: aabbc
+q0aabbc ⊢ Xq1abbc ⊢ Xaq1bbc ⊢ XaYq2bc ⊢ XaYbq2c ⊢ XaYq3bZ ⊢ Xaq3YbZ ⊢ Xq3aYbZ ⊢ q3XaYbZ ⊢ Xq0aYbZ ⊢ XXq1YbZ ⊢ XXYq1bZ ⊢ XXYYq2Z ⊢ XXYYZq2_  (REJECT)
+These are the steps of the last path tested before declaring rejection.
+

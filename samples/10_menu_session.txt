@@ -1,0 +1,25 @@
+Automata Simulator - choose the type of machine:
+  1. finite
+  2. pushdown
+  3. turing
+  4. mealy
+  5. moore
+  6. load a machine from a JSON file
+Your choice: The states (e.g. q0 q1 q2): Input alphabet (e.g. a b c): Initial state: Final states: Number of transitions: Enter each transition on one line:  current_state  symbol  new_state            (use ε for an ε-move)
+  transition 1:   transition 2: 
+Machine type: Finite accepter
+({q0, q1}, {a, b}, δ, q0, {q1})
+δ(q0, a) = {q1}
+δ(q1, b) = {q1}
+
+Input string (empty line to quit, ε for the empty string): Input string: abb
+q0abb ⊢ q1bb ⊢ q1b ⊢ q1  (ACCEPT)
+Steps leading to acceptance: 3
+
+
+Input string (empty line to quit, ε for the empty string): Input string: ba
+q0ba  (REJECT)
+These are the steps of the last path tested before declaring rejection.
+
+
+Input string (empty line to quit, ε for the empty string): 

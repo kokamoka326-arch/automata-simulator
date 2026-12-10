@@ -1,0 +1,17 @@
+Machine type: Mealy machine
+Formal definition:
+({s0, sa}, {a, b}, {0, 1}, δ, λ, s0)
+δ(s0, a) = sa,  λ(s0, a) = 0
+δ(s0, b) = s0,  λ(s0, b) = 0
+δ(sa, a) = sa,  λ(sa, a) = 0
+δ(sa, b) = s0,  λ(sa, b) = 1
+
+Input string: aabab
+  Start in s0
+  Step 1: s0 --a/0--> sa    output so far: 0
+  Step 2: sa --a/0--> sa    output so far: 00
+  Step 3: sa --b/1--> s0    output so far: 001
+  Step 4: s0 --a/0--> sa    output so far: 0010
+  Step 5: sa --b/1--> s0    output so far: 00101
+  Final output: 00101
+

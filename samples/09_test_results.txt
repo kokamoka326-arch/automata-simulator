@@ -1,0 +1,18 @@
+test_dfa_figure3 (test_simulator.TestAccepters.test_dfa_figure3) ... ok
+test_nfa_ends_with_ab (test_simulator.TestAccepters.test_nfa_ends_with_ab) ... ok
+test_nfa_with_epsilon (test_simulator.TestAccepters.test_nfa_with_epsilon) ... ok
+test_npda_even_palindrome (test_simulator.TestAccepters.test_npda_even_palindrome) ... ok
+test_pda_anbn (test_simulator.TestAccepters.test_pda_anbn) ... ok
+test_tm_anbncn (test_simulator.TestAccepters.test_tm_anbncn) ... ok
+test_accept_trace (test_simulator.TestPaperExample.test_accept_trace) ... ok
+test_reject_trace (test_simulator.TestPaperExample.test_reject_trace) ... ok
+test_bad_table_gives_clear_error (test_simulator.TestSafety.test_bad_table_gives_clear_error) ... ok
+test_turing_machine_that_never_halts (test_simulator.TestSafety.test_turing_machine_that_never_halts)
+A TM that moves right forever must stop at the step limit, not hang. ... ok
+test_mealy_detect_ab (test_simulator.TestTransducers.test_mealy_detect_ab) ... ok
+test_moore_parity (test_simulator.TestTransducers.test_moore_parity) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.126s
+
+OK

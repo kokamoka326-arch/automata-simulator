@@ -1,0 +1,26 @@
+Machine type: Finite accepter
+Deterministic
+Formal definition:
+({q0, q1, q2}, {a, b, c}, δ, q0, {q2})
+δ(q0, a) = {q0}
+δ(q0, b) = {q1}
+δ(q1, b) = {q1}
+δ(q1, c) = {q2}
+δ(q2, c) = {q2}
+
+Input string: aabbcc
+q0aabbcc ⊢ q0abbcc ⊢ q0bbcc ⊢ q1bcc ⊢ q1cc ⊢ q2c ⊢ q2  (ACCEPT)
+Steps leading to acceptance: 6
+
+Input string: aacc
+q0aacc ⊢ q0acc ⊢ q0cc  (REJECT)
+These are the steps of the last path tested before declaring rejection.
+
+Input string: bc
+q0bc ⊢ q1c ⊢ q2  (ACCEPT)
+Steps leading to acceptance: 2
+
+Input string: abcab
+q0abcab ⊢ q0bcab ⊢ q1cab ⊢ q2ab  (REJECT)
+These are the steps of the last path tested before declaring rejection.
+
